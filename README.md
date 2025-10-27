@@ -20,7 +20,6 @@ EventVibes is a decentralized event-ticketing and experiences platform built to 
 - Blockchain: Sui (Move-based smart assets, object model)
 - Smart contracts: Sui Move modules for token/ticket logic
 - Frontend: TypeScript (React ) for UI
-- Storage: IPFS or Arweave for media and metadata persistence
 - Indexing / API: Lightweight indexer or third-party indexing service for querying on-chain objects
 
 ## Why Sui?
@@ -38,7 +37,6 @@ EventVibes is a decentralized event-ticketing and experiences platform built to 
 - Minting flows: Implement permissioned minting for organizers (capability token) and open sale flows with payment integration (SUI or other supported tokens).
 - Transfers: Use Move transfer semantics to move ticket ownership. Optional on-transfer hooks to update event attendance lists.
 - Validation: Check ticket validity at gate using on-chain state or signed off-chain receipts derived from on-chain object ownership.
-- Wallet UX: Use sui.js to construct transactions that call Move entry functions or transfer objects. Support batching where appropriate for UX.
 - Testnet & Local: Support deployment to Sui devnet/testnet and local Sui fullnode for local development.
 
 ## Getting Started (Developer)
